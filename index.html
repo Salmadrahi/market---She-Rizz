@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>She Rizz - Your Personal AI Dating Coach</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #0b0914;
+            --surface-color: #1a162b;
+            --primary-gradient: linear-gradient(135deg, #ff3366 0%, #a233ff 100%);
+            --text-main: #ffffff;
+            --text-muted: #a09eb0;
+            --card-border: rgba(255, 255, 255, 0.05);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 100px 0 60px;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 20px;
+            background: var(--primary-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: var(--text-muted);
+            max-width: 600px;
+            margin: 0 auto 40px;
+        }
+
+        /* Features Section */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+            padding: 40px 0;
+        }
+
+        .feature-card {
+            background-color: var(--surface-color);
+            border: 1px solid var(--card-border);
+            border-radius: 24px;
+            padding: 32px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(162, 51, 255, 0.1);
+            border-color: rgba(255, 51, 102, 0.3);
+        }
+
+        .feature-icon {
+            font-size: 2.5rem;
+            margin-bottom: 16px;
+        }
+
+        .feature-card h3 {
+            font-size: 1.25rem;
+            margin-bottom: 12px;
+            color: var(--text-main);
+        }
+
+        .feature-card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        /* Coach Rizzy Section */
+        .coach-section {
+            background: var(--surface-color);
+            border-radius: 32px;
+            padding: 60px 40px;
+            margin: 60px 0;
+            text-align: center;
+            border: 1px solid var(--card-border);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .coach-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: var(--primary-gradient);
+        }
+
+        .coach-section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 16px;
+        }
+
+        .coach-section p {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* Download Section */
+        .download-section {
+            text-align: center;
+            padding: 60px 0 100px;
+        }
+
+        .download-section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+        }
+
+        .app-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            padding: 16px 32px;
+            border-radius: 100px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: #ffffff;
+            background: var(--primary-gradient);
+            transition: opacity 0.3s ease, transform 0.3s ease;
+        }
+
+        .btn:hover {
+            opacity: 0.9;
+            transform: scale(1.05);
+        }
+
+        /* Footer */
+        footer {
+            border-top: 1px solid var(--card-border);
+            padding: 40px 0;
+            text-align: center;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 24px;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            color: var(--text-muted);
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--text-main);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            .coach-section {
+                padding: 40px 24px;
+            }
+            .coach-section h2 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <main class="container">
+        <section class="hero">
+            <h1>She Rizz</h1>
+            <h2>Your Rizz, Elevated.</h2>
+            <br>
+            <p>Built with intelligent AI to help you navigate modern dating with confidence and clarity. Never second-guess a text again.</p>
+        </section>
+
+        <section class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">🚩</div>
+                <h3>Red Flag Scanner</h3>
+                <p>Analyze his messages for manipulation, love-bombing, and hidden red flags.</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">🛑</div>
+                <h3>Boundary Setter</h3>
+                <p>Get firm, polite, and effective responses to shut down inappropriate behavior.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🕵️‍♀️</div>
+                <h3>Vetting Assistant</h3>
+                <p>Smart, psychological questions designed to reveal his true character.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">💅</div>
+                <h3>Witty Comebacks</h3>
+                <p>Slay low-effort messages like "hey" or "wyd" with clever, engaging responses.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🔍</div>
+                <h3>Decode His Text</h3>
+                <p>Find out what he really means and get exact scripts on how to reply.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🚥</div>
+                <h3>Dating Score</h3>
+                <p>Rate him green, yellow, or red based on the effort and tone of his texts.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">📊</div>
+                <h3>Situationship Analyzer</h3>
+                <p>Get a comprehensive interest score, red flag count, and compatibility breakdown.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">✨</div>
+                <h3>Lines Generator</h3>
+                <p>Situation-perfect lines that actually land, whether you're opening or flirting.</p>
+            </div>
+        </section>
+
+        <section class="coach-section">
+            <div class="feature-icon" style="font-size: 4rem; margin-bottom: 20px;">🤖💬</div>
+            <h2>Coach Rizzy</h2>
+            <h3 style="color: var(--text-muted); margin-bottom: 20px;">Your Personal AI Coach</h3>
+            <p>Get real-time advice from your pocket dating expert. Ask absolutely anything about dating, relationships, setting boundaries, and building your confidence.</p>
+        </section>
+
+        <section class="download-section">
+            <h2>Ready to elevate your dating life?</h2>
+            <p style="color: var(--text-muted); margin-bottom: 30px;">Available now on iOS and Android.</p>
+            <div class="app-buttons">
+                <a href="#" class="btn">📱 Download for iOS</a>
+                <a href="#" class="btn">🤖 Download for Android</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Use</a>
+                <a href="#">EULA</a>
+            </div>
+            <p style="color: var(--text-muted); font-size: 0.8rem; margin-top: 20px;">
+                &copy; 2026 She Rizz. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
